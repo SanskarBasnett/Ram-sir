@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admission Form</title>
+</head>
+<body>
+
+    <h1>Student Admission Form</h1>
+
+    <form>
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>
+                Full Name:
+                <input type="text" placeholder="Enter your full name" required>
+            </label>
+            <br><br>
+
+            <label>
+                Email:
+                <input type="email" placeholder="Enter your email" required>
+            </label>
+            <br><br>
+
+            <label>
+                Phone:
+                <input type="tel" placeholder="Enter phone number">
+            </label>
+            <br><br>
+
+            <label>
+                Date of Birth:
+                <input type="date">
+            </label>
+        </fieldset>
+
+        <br>
+
+        <!-- Other Details -->
+        <fieldset>
+            <legend>Other Details</legend>
+
+            <label>
+                Course:
+                <select>
+                    <optgroup label="Technology">
+                        <option>Web Development</option>
+                        <option>AI</option>
+                    </optgroup>
+                </select>
+            </label>
+            <br><br>
+
+            <label>
+                Upload Photo:
+                <input type="file">
+            </label>
+            <br><br>
+
+            <label>
+                <input type="checkbox" required>
+                I agree to the Terms & Conditions
+            </label>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>

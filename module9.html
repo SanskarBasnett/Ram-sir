@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Mini Projects</title>
+
+    <!-- SEO Meta -->
+    <meta name="description" content="HTML real-world mini projects including contact form, registration, table and FAQ">
+    <meta name="keywords" content="HTML, Mini Projects, Forms, Tables, FAQ">
+</head>
+<body>
+
+    <header>
+        <h1>HTML Real-World Mini Projects</h1>
+        <p>Module 9 – Combined Practice File</p>
+    </header>
+
+    <nav>
+        <a href="#contact">Contact</a> |
+        <a href="#register">Registration</a> |
+        <a href="#admin">Admin Table</a> |
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <hr>
+
+    <!-- 1. CONTACT US PAGE -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <label>
+                Name:
+                <input type="text" required>
+            </label>
+            <br><br>
+
+            <label>
+                Email:
+                <input type="email" required>
+            </label>
+            <br><br>
+
+            <label>
+                Message:
+                <textarea rows="4" cols="30"></textarea>
+            </label>
+            <br><br>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- 2. STUDENT REGISTRATION PAGE -->
+    <section id="register">
+        <h2>Student Registration</h2>
+
+        <form>
+            <fieldset>
+                <legend>Student Details</legend>
+
+                <label>
+                    Full Name:
+                    <input type="text" required>
+                </label>
+                <br><br>
+
+                <label>
+                    Email:
+                    <input type="email" required>
+                </label>
+                <br><br>
+
+                <label>
+                    Course:
+                    <select>
+                        <option>Web Development</option>
+                        <option>AI</option>
+                        <option>Data Science</option>
+                    </select>
+                </label>
+                <br><br>
+
+                <label>
+                    <input type="checkbox" required>
+                    I agree to the rules
+                </label>
+            </fieldset>
+
+            <br>
+            <button type="submit">Register</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- 3. ADMIN DATA TABLE -->
+    <section id="admin">
+        <h2>Admin Data Table</h2>
+
+        <table border="1">
+            <caption>Registered Students</caption>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Course</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Ram</td>
+                    <td>Web Development</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Sita</td>
+                    <td>AI</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- 4. FAQ PAGE -->
+    <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+            <summary>What is HTML?</summary>
+            <p>HTML is used to create the structure of web pages.</p>
+        </details>
+
+        <details>
+            <summary>Is HTML hard to learn?</summary>
+            <p>No, HTML is very beginner friendly.</p>
+        </details>
+
+        <details>
+            <summary>What should I learn next?</summary>
+            <p>You should learn CSS for styling.</p>
+        </details>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 HTML Practice Project</p>
+    </footer>
+
+</body>
+</html>

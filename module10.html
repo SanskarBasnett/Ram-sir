@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sanskar Basnet - Personal Website</title>
+
+    <!-- SEO Meta -->
+    <meta name="description" content="Personal website of Sanskar Basnet. Includes profile, registration, table, FAQ, and media.">
+    <meta name="keywords" content="HTML, Personal Website, Registration Form, Data Table, Profile, FAQ">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sanskar Basnet</h1>
+        <p>Web Developer & Aspiring Front-End Developer</p>
+        <img src="profile.jpg" alt="Profile photo of Sanskar" width="150">
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About Me</a> |
+        <a href="#registration">Register</a> |
+        <a href="#students">Student Table</a> |
+        <a href="#faq">FAQ</a> |
+        <a href="#media">Media</a>
+    </nav>
+
+    <hr>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am Sanskar Basnet. I am learning HTML, CSS, and front-end web development. 
+            This website demonstrates my skills with HTML and semantic, accessible code.
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- Registration Form -->
+    <section id="registration">
+        <h2>Registration Form</h2>
+        <form>
+            <fieldset>
+                <legend>Student Registration</legend>
+
+                <label>
+                    Full Name:
+                    <input type="text" required>
+                </label>
+                <br><br>
+
+                <label>
+                    Email:
+                    <input type="email" required>
+                </label>
+                <br><br>
+
+                <label>
+                    Course:
+                    <select>
+                        <option>Web Development</option>
+                        <option>AI</option>
+                        <option>Data Science</option>
+                    </select>
+                </label>
+                <br><br>
+
+                <label>
+                    <input type="checkbox" required>
+                    I agree to the terms
+                </label>
+            </fieldset>
+
+            <br>
+            <button type="submit">Register</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Student Data Table -->
+    <section id="students">
+        <h2>Registered Students</h2>
+        <table border="1">
+            <caption>Student Data</caption>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Course</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Ram</td>
+                    <td>Web Development</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Sita</td>
+                    <td>AI</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+            <summary>What is HTML?</summary>
+            <p>HTML is the standard markup language for creating web pages.</p>
+        </details>
+
+        <details>
+            <summary>Do I need prior experience?</summary>
+            <p>No, HTML is beginner-friendly and easy to learn.</p>
+        </details>
+
+        <details>
+            <summary>What’s next after HTML?</summary>
+            <p>CSS is next for styling and layout, followed by JavaScript.</p>
+        </details>
+    </section>
+
+    <hr>
+
+    <!-- Media Section -->
+    <section id="media">
+        <h2>Media</h2>
+
+        <h3>Profile Photo</h3>
+        <img src="profile.jpg" alt="Profile photo of Sanskar" width="200">
+
+        <h3>Audio</h3>
+        <audio controls>
+            <source src="song.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <h3>Video</h3>
+        <video controls width="300">
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video element.
+        </video>
+
+        <h3>YouTube Video</h3>
+        <iframe 
+            width="300" 
+            height="200" 
+            src="https://www.youtube.com/embed/xciwYxZuxog" 
+            title="YouTube video"
+            frameborder="0" 
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sanskar Basnet. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

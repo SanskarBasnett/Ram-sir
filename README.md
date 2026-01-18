@@ -24,6 +24,12 @@ A semantic HTML example demonstrating:
 - `<aside>` - Additional/related information
 - `<footer>` - Footer with copyright and contact info
 
+### Module Files (module1.html - module10.html)
+A series of 10 HTML modules covering different web development topics and concepts:
+- **module1.html** through **module10.html** - Progressive learning modules
+- Each module demonstrates specific HTML elements
+- Designed for step-by-step learning and practice
+
 ## Assets Folder
 Contains local resources used in the project (images, media files, etc.)
 
